@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目复盘成笔记"
+  short_description: "把真实项目、截图和结果整理成自然可信、可发布的小红书图文草稿"
+  default_prompt: "Use $project-to-xhs to turn my project notes and evidence into an honest Xiaohongshu draft."
